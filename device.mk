@@ -149,6 +149,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.device_config.runtime_native.usap_pool_enabled=true \
     pm.dexopt.install=verify \
     pm.dexopt.bg-dexopt=speed-profile \
+    dalvik.vm.dex2oat-flags=--no-watch-dog \
     dalvik.vm.dex2oat-threads=4 \
     dalvik.vm.dex2oat-swap=false \
     dalvik.vm.madvise-random=true \
