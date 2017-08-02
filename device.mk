@@ -268,6 +268,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.iorapd.enable=false \
     persist.traced.enable=0
 
+# Boot
+PRODUCT_PROPERTY_OVERRIDES += \
+    sys.vendor.shutdown.waittime=500 \
+    ro.build.shutdown_timeout=0
+
 # Media configuration
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
