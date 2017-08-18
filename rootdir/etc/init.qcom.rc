@@ -180,6 +180,12 @@ on boot
     chown system system /proc/touchpanel/double_tap_enable
     chmod 0660 /proc/touchpanel/double_tap_enable
 
+service power_off_alarm /system/vendor/bin/power_off_alarm
+    class core
+    group system
+    disabled
+    oneshot
+
 service irsc_util /system/vendor/bin/irsc_util "/system/vendor/etc/sec_config"
     class main
     user root
