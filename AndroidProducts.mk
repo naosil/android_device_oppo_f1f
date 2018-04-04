@@ -14,3 +14,7 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_f1f.mk
+
+COMMON_LUNCH_CHOICES := \
+    lineage_f1f-eng \
+    lineage_f1f-userdebug
