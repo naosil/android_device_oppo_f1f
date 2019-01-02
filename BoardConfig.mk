@@ -101,6 +101,15 @@ TARGET_USES_ION := true
 TARGET_HAS_HDR_DISPLAY := false
 TARGET_HAS_WIDE_COLOR_DISPLAY := false
 
+# Dexpreopt
+ifeq ($(HOST_OS),linux)
+  ifneq ($(TARGET_BUILD_VARIANT),eng)
+    WITH_DEXPREOPT := true
+    USE_DEX2OAT_DEBUG := false
+    WITH_DEXPREOPT_DEBUG_INFO := false
+  endif
+endif
+
 # HWUI
 HWUI_COMPILE_FOR_PERF := true
 
