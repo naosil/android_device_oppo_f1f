@@ -150,6 +150,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     pm.dexopt.bg-dexopt=speed-profile \
     dalvik.vm.dex2oat-threads=4 \
     dalvik.vm.dex2oat-swap=false \
+    dalvik.vm.madvise-random=true \
     dalvik.vm.minidebuginfo=false \
     dalvik.vm.dex2oat-minidebuginfo=false
 
