@@ -317,6 +317,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libcnefeatureconfig \
     librmnetctl \
+    libshims_boringssl \
+    libshims_ims \
     libxml2
 
 PRODUCT_PROPERTY_OVERRIDES += \
