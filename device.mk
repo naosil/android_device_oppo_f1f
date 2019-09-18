@@ -20,6 +20,8 @@ LOCAL_PATH := device/oppo/f1f
 # Overlay
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
+$(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_l_mr1.mk)
+
 PRODUCT_ENFORCE_RRO_TARGETS := framework-res
 
 # Permissions
