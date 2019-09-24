@@ -46,6 +46,7 @@ drm.service.enabled=true
 
 # Media
 debug.stagefright.ccodec=0
+media.stagefright.thumbnail.prefer_hw_codecs=true
 
 # Memory optimizations
 ro.vendor.qti.sys.fw.bservice_enable=true
