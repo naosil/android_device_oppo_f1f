@@ -43,6 +43,9 @@ sys.use_fifo_ui=1
 # DRM
 drm.service.enabled=true
 
+# Media
+debug.stagefright.ccodec=0
+
 # Memory optimizations
 ro.vendor.qti.sys.fw.bservice_enable=true
 ro.vendor.qti.sys.fw.bservice_limit=5
