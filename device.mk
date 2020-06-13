@@ -145,6 +145,7 @@ PRODUCT_ART_TARGET_INCLUDE_DEBUG_BUILD := false
 PRODUCT_DISABLE_SCUDO := true
 
 PRODUCT_PROPERTY_OVERRIDES += \
+    persist.device_config.runtime_native.usap_pool_enabled=true \
     pm.dexopt.install=verify \
     pm.dexopt.bg-dexopt=speed-profile \
     dalvik.vm.dex2oat-threads=4 \
