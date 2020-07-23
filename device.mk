@@ -152,6 +152,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.dex2oat-threads=4 \
     dalvik.vm.dex2oat-swap=false \
     dalvik.vm.madvise-random=true \
+    dalvik.vm.systemservercompilerfilter=speed-profile \
     dalvik.vm.minidebuginfo=false \
     dalvik.vm.dex2oat-minidebuginfo=false
 
