@@ -260,6 +260,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.lmk.critical=0 \
     ro.lmk.use_psi=false
 
+# Disable traced and iorapd
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.iorapd.enable=false \
+    persist.traced.enable=0
+
 # Media configuration
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
