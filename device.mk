@@ -224,11 +224,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.light@2.0-service.oppo_msm8939
 
-# LiveDisplay
-PRODUCT_PACKAGES += \
-    vendor.lineage.livedisplay@2.0-service-legacymm \
-    vendor.lineage.livedisplay@2.0-service-sysfs
-
 # Low Memory Killer
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.lmk.critical_upgrade=true \
