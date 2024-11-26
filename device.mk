@@ -165,6 +165,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     pm.dexopt.bg-dexopt=speed-profile \
     dalvik.vm.dex2oat-flags=--no-watch-dog \
     dalvik.vm.dex2oat-threads=4 \
+    dalvik.vm.dex2oat-cpu-set=4,5,6,7 \
     dalvik.vm.dex2oat-swap=false \
     dalvik.vm.madvise-random=true \
     dalvik.vm.systemservercompilerfilter=speed-profile \
