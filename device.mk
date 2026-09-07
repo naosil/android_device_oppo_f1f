@@ -145,6 +145,20 @@ PRODUCT_MINIMIZE_JAVA_DEBUG_INFO := true
 PRODUCT_ART_TARGET_INCLUDE_DEBUG_BUILD := false
 PRODUCT_DISABLE_SCUDO := true
 
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    SystemUI \
+    Settings \
+    TeleService \
+    Dialer \
+    Contacts \
+    messaging \
+    DocumentsUI \
+    Snap \
+    Gallery2 \
+    Eleven \
+    Etar \
+    StorageManager
+
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.device_config.runtime_native.usap_pool_enabled=true \
     pm.dexopt.install=verify \
