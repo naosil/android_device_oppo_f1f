@@ -33,6 +33,9 @@ on early-init
     mount debugfs debugfs /sys/kernel/debug
     chmod 0755 /sys/kernel/debug
 
+    # ZRAM setup
+    write /sys/block/zram0/comp_algorithm lz4
+
 on fs
     wait /dev/block/platform/soc.0/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc.0/${ro.boot.bootdevice} /dev/block/bootdevice
@@ -40,6 +43,16 @@ on fs
     mount_all /vendor/etc/fstab.qcom
 
     restorecon_recursive /persist
+
+on post-fs
+    # ZRAM
+    swapon_all /vendor/etc/fstab.qcom
+    write /proc/sys/vm/page-cluster 0
+    write /proc/sys/vm/swappiness 100
+    write /proc/sys/vm/dirty_background_ratio 5
+    write /proc/sys/vm/dirty_expire_centisecs 200
+    write /proc/sys/vm/dirty_ratio 20
+    write /proc/sys/vm/vfs_cache_pressure 65
 
 on post-fs-data
     # Create folder for mm-qcamera-daemon
