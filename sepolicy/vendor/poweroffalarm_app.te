@@ -1,0 +1,2 @@
+allow poweroffalarm_app persist_file:dir { rw_dir_perms search };
+allow poweroffalarm_app persist_file:file create_file_perms;
