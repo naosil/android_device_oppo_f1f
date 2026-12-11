@@ -30,6 +30,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include <fcntl.h>
 #include <errno.h>
 #include <math.h>
+#include <string.h>
 #include <poll.h>
 #include <unistd.h>
 #include <dirent.h>
@@ -134,6 +135,7 @@ int VirtualSensor::injectEvents(sensors_event_t* data, int count)
 	for (i = 0; i < count; i++) {
 		event = data[i];
 		sensors_event_t out;
+		memset(&out, 0, sizeof(out));
 		if (mFreeSpace && (event.type != SENSOR_TYPE_META_DATA)) {
 			if (algo->methods->convert(&event, &out))
 				continue;
@@ -145,6 +147,14 @@ int VirtualSensor::injectEvents(sensors_event_t* data, int count)
 			out.flags = context->sensor->flags;
 #endif
 			out.timestamp = event.timestamp;
+
+			if (out.type == SENSOR_TYPE_ROTATION_VECTOR && out.data[3] == 0.0f) {
+				float sq = 1.0f - (out.data[0] * out.data[0] +
+						out.data[1] * out.data[1] +
+						out.data[2] * out.data[2]);
+				out.data[3] = (sq > 0.0f) ? sqrtf(sq) : 0.0f;
+				out.data[4] = -1.0f;
+			}
 
 			*mWrite++ = out;
 			mFreeSpace--;
