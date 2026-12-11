@@ -313,4 +313,7 @@
         <item>com.google.android.gms/com.google.android.gms.nearby.messages.service.NearbyMessagesService</item>
     </string-array>
 
+    <!-- Disable fading marquee to reduce UI overhead -->
+    <bool name="config_ui_enableFadingMarquee">false</bool>
+
 </resources>
