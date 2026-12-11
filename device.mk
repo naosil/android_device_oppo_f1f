@@ -139,6 +139,15 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heapminfree=2m \
     dalvik.vm.heapmaxfree=8m
 
+# Dexopt
+PRODUCT_PROPERTY_OVERRIDES += \
+    pm.dexopt.install=verify \
+    pm.dexopt.bg-dexopt=speed-profile \
+    dalvik.vm.dex2oat-threads=4 \
+    dalvik.vm.dex2oat-swap=false \
+    dalvik.vm.minidebuginfo=false \
+    dalvik.vm.dex2oat-minidebuginfo=false
+
 # Density
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xhdpi
