@@ -1,6 +1,4 @@
 on boot
-    chown system system /proc/touchpanel/glove_mode_enable
-    chmod 0660 /proc/touchpanel/glove_mode_enable
     chown system system /proc/touchpanel/up_swipe_enable
     chmod 0660 /proc/touchpanel/up_swipe_enable
     chown system system /proc/touchpanel/down_swipe_enable
