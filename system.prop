@@ -60,7 +60,7 @@ ro.vendor.qti.sys.fw.trim_enable_memory=2147483648
 
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
-ro.core_ctl_min_cpu=0
+ro.core_ctl_min_cpu=4
 ro.core_ctl_max_cpu=4
 
 # RIL
