@@ -186,6 +186,17 @@ on boot
     chown system system /proc/touchpanel/double_tap_enable
     chmod 0660 /proc/touchpanel/double_tap_enable
 
+    # BMS
+    chown root system /sys/class/power_supply/bms/current_now
+    chown root system /sys/class/power_supply/bms/voltage_ocv
+    chmod 0664 /sys/class/power_supply/bms/current_now
+    chmod 0664 /sys/class/power_supply/bms/voltage_ocv
+
+service vm_bms /system/vendor/bin/vm_bms
+    class main
+    user root
+    group root wakelock
+
 service power_off_alarm /system/vendor/bin/power_off_alarm
     class core
     group system

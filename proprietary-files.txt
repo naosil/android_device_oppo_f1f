@@ -157,6 +157,9 @@ vendor/bin/perfd
 vendor/lib64/libqti-perfd-client.so
 vendor/lib/libqti-perfd-client.so
 
+# BMS
+bin/vm_bms:vendor/bin/vm_bms
+
 # Postprocessing
 bin/mm-pp-daemon:vendor/bin/mm-pp-daemon
 vendor/lib64/libdisp-aba.so
