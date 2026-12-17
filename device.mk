@@ -262,11 +262,14 @@ PRODUCT_PACKAGES += \
 
 # Low Memory Killer
 PRODUCT_PROPERTY_OVERRIDES += \
+    ro.config.per_app_memcg=false \
+    ro.lmk.use_psi=false \
+    ro.lmk.use_minfree_levels=true \
+    ro.lmk.kill_heaviest_task=true \
+    ro.lmk.swap_free_low_percentage=20 \
     ro.lmk.critical_upgrade=true \
-    ro.lmk.upgrade_pressure=40 \
-    ro.lmk.downgrade_pressure=60 \
-    ro.lmk.critical=0 \
-    ro.lmk.use_psi=false
+    ro.lmk.upgrade_pressure=60 \
+    ro.lmk.downgrade_pressure=80
 
 # Disable traced
 PRODUCT_PROPERTY_OVERRIDES += \
