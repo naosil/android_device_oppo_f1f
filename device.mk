@@ -268,9 +268,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.lmk.critical=0 \
     ro.lmk.use_psi=false
 
-# Disable traced and iorapd
+# Disable traced
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.iorapd.enable=false \
     persist.traced.enable=0
 
 # Boot
