@@ -1,1 +1,2 @@
 allow perfd proc_kernel_sched:file { open read write };
+dontaudit perfd self:capability dac_override;

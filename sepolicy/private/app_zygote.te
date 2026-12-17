@@ -1,0 +1,2 @@
+allow app_zygote ion_device:chr_file getattr;
+allow app_zygote pmsg_device:chr_file getattr;
